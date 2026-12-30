@@ -1,0 +1,7 @@
+build
+.cache
+**/dependencies.lock
+**/sdkconfig*
+managed_components
+generated
+tools/web-bundle/node_modules

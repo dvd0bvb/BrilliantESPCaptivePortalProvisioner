@@ -1,0 +1,17 @@
+version: "0.1.0"
+description: "Modern C++ wrapper around ESP-IDF esp_wifi and related network services"
+url: "https://github.com/dvd0bvb/BrilliantESPCaptivePortalProvisioner"
+dependencies:
+  idf: ">=6.1"
+  espressif/esp-boost: "*"
+  espressif/network_provisioning: ^1.5.0
+  BrilliantESPNetif:
+    git: https://github.com/dvd0bvb/BrilliantESPNetif
+  BrilliantESPNvs:
+    git: https://github.com/dvd0bvb/BrilliantESPNvs
+  BrilliantESPWifi:
+    git: https://github.com/dvd0bvb/BrilliantESPWifi
+  BrilliantESPEventAwaitable:
+    git: https://github.com/dvd0bvb/BrilliantESPEventAwaitable
+  BrilliantESPHttp:
+    git: https://github.com/dvd0bvb/BrilliantESPHttp

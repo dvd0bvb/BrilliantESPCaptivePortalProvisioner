@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+import "constants.proto";
+
+enum IpMode {
+    AUTO = 0;
+    STATIC = 1;
+}
+
+enum IpType {
+    IPV4 = 0;
+    IPV6 = 1;
+}
+
+message StaticIpConfig {
+    IpType type = 1;
+    bytes ip = 2;
+    bytes netmask = 3;
+    bytes gateway = 4;
+    bytes dns_primary = 5;
+    bytes dns_secondary = 6; // Optional; empty string if unused
+}
+
+message CmdSetIntfSettings {
+    IpMode mode = 1;
+    StaticIpConfig static_ip = 2; // Ignored when mode == AUTO
+}
+
+message RespSetIntfSettings {
+    Status status = 1; // TODO use Status from constants.proto
+    string error_msg = 2; // Optional human-readable reason on InvalidArg/Fail
+}

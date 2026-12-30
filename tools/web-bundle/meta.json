@@ -1,0 +1,2169 @@
+{
+  "inputs": {
+    "node_modules/@noble/hashes/_u64.js": {
+      "bytes": 5012,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@noble/hashes/utils.js": {
+      "bytes": 35236,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@noble/hashes/_md.js": {
+      "bytes": 11374,
+      "imports": [
+        {
+          "path": "node_modules/@noble/hashes/_u64.js",
+          "kind": "import-statement",
+          "original": "./_u64.js"
+        },
+        {
+          "path": "node_modules/@noble/hashes/utils.js",
+          "kind": "import-statement",
+          "original": "./utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/hashes/sha2.js": {
+      "bytes": 24165,
+      "imports": [
+        {
+          "path": "node_modules/@noble/hashes/_md.js",
+          "kind": "import-statement",
+          "original": "./_md.js"
+        },
+        {
+          "path": "node_modules/@noble/hashes/utils.js",
+          "kind": "import-statement",
+          "original": "./utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/utils.js": {
+      "bytes": 25199,
+      "imports": [
+        {
+          "path": "node_modules/@noble/hashes/utils.js",
+          "kind": "import-statement",
+          "original": "@noble/hashes/utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/modular.js": {
+      "bytes": 40628,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/curve.js": {
+      "bytes": 36093,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/edwards.js": {
+      "bytes": 34318,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/curve.js",
+          "kind": "import-statement",
+          "original": "./curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/fft.js": {
+      "bytes": 26942,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/hash-to-curve.js": {
+      "bytes": 28786,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/frost.js": {
+      "bytes": 51147,
+      "imports": [
+        {
+          "path": "node_modules/@noble/hashes/utils.js",
+          "kind": "import-statement",
+          "original": "@noble/hashes/utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/curve.js",
+          "kind": "import-statement",
+          "original": "./curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/fft.js",
+          "kind": "import-statement",
+          "original": "./fft.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/hash-to-curve.js",
+          "kind": "import-statement",
+          "original": "./hash-to-curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/montgomery.js": {
+      "bytes": 15317,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/curve.js",
+          "kind": "import-statement",
+          "original": "./curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/abstract/oprf.js": {
+      "bytes": 18924,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "../utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/curve.js",
+          "kind": "import-statement",
+          "original": "./curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/hash-to-curve.js",
+          "kind": "import-statement",
+          "original": "./hash-to-curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./modular.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/curves/ed25519.js": {
+      "bytes": 30122,
+      "imports": [
+        {
+          "path": "node_modules/@noble/hashes/sha2.js",
+          "kind": "import-statement",
+          "original": "@noble/hashes/sha2.js"
+        },
+        {
+          "path": "node_modules/@noble/hashes/utils.js",
+          "kind": "import-statement",
+          "original": "@noble/hashes/utils.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/curve.js",
+          "kind": "import-statement",
+          "original": "./abstract/curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/edwards.js",
+          "kind": "import-statement",
+          "original": "./abstract/edwards.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/frost.js",
+          "kind": "import-statement",
+          "original": "./abstract/frost.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/hash-to-curve.js",
+          "kind": "import-statement",
+          "original": "./abstract/hash-to-curve.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/modular.js",
+          "kind": "import-statement",
+          "original": "./abstract/modular.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/montgomery.js",
+          "kind": "import-statement",
+          "original": "./abstract/montgomery.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/abstract/oprf.js",
+          "kind": "import-statement",
+          "original": "./abstract/oprf.js"
+        },
+        {
+          "path": "node_modules/@noble/curves/utils.js",
+          "kind": "import-statement",
+          "original": "./utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/types.js": {
+      "bytes": 616,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/is-message.js": {
+      "bytes": 1077,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js": {
+      "bytes": 2381,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/varint.js": {
+      "bytes": 11814,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js": {
+      "bytes": 4377,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/varint.js",
+          "kind": "import-statement",
+          "original": "./wire/varint.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js": {
+      "bytes": 4895,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "../descriptors.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js": {
+      "bytes": 5209,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./scalar.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js": {
+      "bytes": 2919,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./unsafe.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js": {
+      "bytes": 2231,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/create.js": {
+      "bytes": 11617,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/is-message.js",
+          "kind": "import-statement",
+          "original": "./is-message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./reflect/scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js",
+          "kind": "import-statement",
+          "original": "./reflect/guard.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js",
+          "kind": "import-statement",
+          "original": "./wkt/wrappers.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js": {
+      "bytes": 1106,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/text-encoding.js": {
+      "bytes": 4238,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js": {
+      "bytes": 24179,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/varint.js",
+          "kind": "import-statement",
+          "original": "./varint.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/text-encoding.js",
+          "kind": "import-statement",
+          "original": "./text-encoding.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect-check.js": {
+      "bytes": 10085,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "../descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/is-message.js",
+          "kind": "import-statement",
+          "original": "../is-message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js",
+          "kind": "import-statement",
+          "original": "./error.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js",
+          "kind": "import-statement",
+          "original": "./guard.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "../wire/binary-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/text-encoding.js",
+          "kind": "import-statement",
+          "original": "../wire/text-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js": {
+      "bytes": 5009,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "../create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js",
+          "kind": "import-statement",
+          "original": "./guard.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js",
+          "kind": "import-statement",
+          "original": "../wkt/wrappers.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect.js": {
+      "bytes": 15207,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "../descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect-check.js",
+          "kind": "import-statement",
+          "original": "./reflect-check.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js",
+          "kind": "import-statement",
+          "original": "./error.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "../create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js",
+          "kind": "import-statement",
+          "original": "../wkt/wrappers.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js",
+          "kind": "import-statement",
+          "original": "./guard.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js",
+          "kind": "import-statement",
+          "original": "./message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/clone.js": {
+      "bytes": 2166,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect.js",
+          "kind": "import-statement",
+          "original": "./reflect/reflect.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js",
+          "kind": "import-statement",
+          "original": "./reflect/guard.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/base64-encoding.js": {
+      "bytes": 6470,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js": {
+      "bytes": 3365,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/restore-json-names.js": {
+      "bytes": 988,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js",
+          "kind": "import-statement",
+          "original": "../reflect/names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "../reflect/unsafe.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/text-format.js": {
+      "bytes": 7075,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "../descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/reflect/nested-types.js": {
+      "bytes": 2989,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/registry.js": {
+      "bytes": 37869,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/text-format.js",
+          "kind": "import-statement",
+          "original": "./wire/text-format.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/nested-types.js",
+          "kind": "import-statement",
+          "original": "./reflect/nested-types.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js",
+          "kind": "import-statement",
+          "original": "./reflect/names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "./wire/binary-encoding.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/boot.js": {
+      "bytes": 4529,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/restore-json-names.js",
+          "kind": "import-statement",
+          "original": "./restore-json-names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/registry.js",
+          "kind": "import-statement",
+          "original": "../registry.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js": {
+      "bytes": 800,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js": {
+      "bytes": 1865,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js": {
+      "bytes": 66564,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/boot.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/boot.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/enum.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js": {
+      "bytes": 16061,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./reflect/scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js",
+          "kind": "import-statement",
+          "original": "./reflect/error.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js",
+          "kind": "import-statement",
+          "original": "./reflect/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "./create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "./wire/binary-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/varint.js",
+          "kind": "import-statement",
+          "original": "./wire/varint.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js": {
+      "bytes": 1637,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/base64-encoding.js",
+          "kind": "import-statement",
+          "original": "../wire/base64-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "../wkt/google/protobuf/descriptor_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/registry.js",
+          "kind": "import-statement",
+          "original": "../registry.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/restore-json-names.js",
+          "kind": "import-statement",
+          "original": "./restore-json-names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js",
+          "kind": "import-statement",
+          "original": "../from-binary.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/timestamp_pb.js": {
+      "bytes": 1388,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/timestamp.js": {
+      "bytes": 1795,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/timestamp_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/timestamp_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "../create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/duration_pb.js": {
+      "bytes": 1377,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/duration.js": {
+      "bytes": 1526,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/duration_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/duration_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "../create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "../proto-int64.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/any_pb.js": {
+      "bytes": 1316,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js": {
+      "bytes": 16471,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "./wire/binary-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js",
+          "kind": "import-statement",
+          "original": "./reflect/error.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js",
+          "kind": "import-statement",
+          "original": "./reflect/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "./proto-int64.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/any.js": {
+      "bytes": 2315,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/any_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/any_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "../create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js",
+          "kind": "import-statement",
+          "original": "../to-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js",
+          "kind": "import-statement",
+          "original": "../from-binary.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/source_context_pb.js": {
+      "bytes": 1416,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/type_pb.js": {
+      "bytes": 9606,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/any_pb.js",
+          "kind": "import-statement",
+          "original": "./any_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/source_context_pb.js",
+          "kind": "import-statement",
+          "original": "./source_context_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/enum.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/api_pb.js": {
+      "bytes": 2594,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/source_context_pb.js",
+          "kind": "import-statement",
+          "original": "./source_context_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/type_pb.js",
+          "kind": "import-statement",
+          "original": "./type_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/extension.js": {
+      "bytes": 946,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/cpp_features_pb.js": {
+      "bytes": 4517,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "./descriptor_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/enum.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/extension.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/extension.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/empty_pb.js": {
+      "bytes": 1299,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/field_mask_pb.js": {
+      "bytes": 1370,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/go_features_pb.js": {
+      "bytes": 6816,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "./descriptor_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/enum.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/extension.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/extension.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/java_features_pb.js": {
+      "bytes": 6252,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "./descriptor_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/enum.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/extension.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/extension.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/struct_pb.js": {
+      "bytes": 3210,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/enum.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/wrappers_pb.js": {
+      "bytes": 3389,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../codegenv2/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/compiler/plugin_pb.js": {
+      "bytes": 4312,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "../../../../codegenv2/file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "../descriptor_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "../../../../codegenv2/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "../../../../codegenv2/enum.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/index.js": {
+      "bytes": 1486,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/timestamp.js",
+          "kind": "import-statement",
+          "original": "./timestamp.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/duration.js",
+          "kind": "import-statement",
+          "original": "./duration.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/any.js",
+          "kind": "import-statement",
+          "original": "./any.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js",
+          "kind": "import-statement",
+          "original": "./wrappers.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/any_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/any_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/api_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/api_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/cpp_features_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/cpp_features_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/descriptor_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/duration_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/duration_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/empty_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/empty_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/field_mask_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/field_mask_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/go_features_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/go_features_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/java_features_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/java_features_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/source_context_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/source_context_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/struct_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/struct_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/timestamp_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/timestamp_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/type_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/type_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/wrappers_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/wrappers_pb.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/compiler/plugin_pb.js",
+          "kind": "import-statement",
+          "original": "./google/protobuf/compiler/plugin_pb.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/extensions.js": {
+      "bytes": 6475,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "./create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js",
+          "kind": "import-statement",
+          "original": "./from-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect.js",
+          "kind": "import-statement",
+          "original": "./reflect/reflect.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./reflect/scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js",
+          "kind": "import-statement",
+          "original": "./to-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "./wire/binary-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js",
+          "kind": "import-statement",
+          "original": "./wkt/wrappers.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/equals.js": {
+      "bytes": 7363,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./reflect/scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect.js",
+          "kind": "import-statement",
+          "original": "./reflect/reflect.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/index.js",
+          "kind": "import-statement",
+          "original": "./wkt/index.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/extensions.js",
+          "kind": "import-statement",
+          "original": "./extensions.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/fields.js": {
+      "bytes": 1471,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wkt/json.js": {
+      "bytes": 1306,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/size-delimited.js": {
+      "bytes": 8373,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js",
+          "kind": "import-statement",
+          "original": "../to-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "./binary-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js",
+          "kind": "import-statement",
+          "original": "../from-binary.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/wire/index.js": {
+      "bytes": 829,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js",
+          "kind": "import-statement",
+          "original": "./binary-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/base64-encoding.js",
+          "kind": "import-statement",
+          "original": "./base64-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/text-encoding.js",
+          "kind": "import-statement",
+          "original": "./text-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/text-format.js",
+          "kind": "import-statement",
+          "original": "./text-format.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/size-delimited.js",
+          "kind": "import-statement",
+          "original": "./size-delimited.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/to-json.js": {
+      "bytes": 24374,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js",
+          "kind": "import-statement",
+          "original": "./reflect/names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/index.js",
+          "kind": "import-statement",
+          "original": "./wkt/index.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js",
+          "kind": "import-statement",
+          "original": "./wkt/wrappers.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/json.js",
+          "kind": "import-statement",
+          "original": "./wkt/json.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/index.js",
+          "kind": "import-statement",
+          "original": "./wire/index.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/extensions.js",
+          "kind": "import-statement",
+          "original": "./extensions.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect-check.js",
+          "kind": "import-statement",
+          "original": "./reflect/reflect-check.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js",
+          "kind": "import-statement",
+          "original": "./reflect/error.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./reflect/scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js",
+          "kind": "import-statement",
+          "original": "./reflect/message.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/from-json.js": {
+      "bytes": 41243,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "./proto-int64.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "./create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js",
+          "kind": "import-statement",
+          "original": "./reflect/error.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect-check.js",
+          "kind": "import-statement",
+          "original": "./reflect/reflect-check.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js",
+          "kind": "import-statement",
+          "original": "./reflect/names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js",
+          "kind": "import-statement",
+          "original": "./reflect/scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js",
+          "kind": "import-statement",
+          "original": "./reflect/unsafe.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js",
+          "kind": "import-statement",
+          "original": "./reflect/message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/base64-encoding.js",
+          "kind": "import-statement",
+          "original": "./wire/base64-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/index.js",
+          "kind": "import-statement",
+          "original": "./wkt/index.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/extensions.js",
+          "kind": "import-statement",
+          "original": "./extensions.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/json.js",
+          "kind": "import-statement",
+          "original": "./wkt/json.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/merge.js": {
+      "bytes": 2478,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/reflect.js",
+          "kind": "import-statement",
+          "original": "./reflect/reflect.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/unknown-enum.js": {
+      "bytes": 896,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/index.js": {
+      "bytes": 1320,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/types.js",
+          "kind": "import-statement",
+          "original": "./types.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/is-message.js",
+          "kind": "import-statement",
+          "original": "./is-message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/create.js",
+          "kind": "import-statement",
+          "original": "./create.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/clone.js",
+          "kind": "import-statement",
+          "original": "./clone.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "./descriptors.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/equals.js",
+          "kind": "import-statement",
+          "original": "./equals.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/fields.js",
+          "kind": "import-statement",
+          "original": "./fields.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/registry.js",
+          "kind": "import-statement",
+          "original": "./registry.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js",
+          "kind": "import-statement",
+          "original": "./to-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js",
+          "kind": "import-statement",
+          "original": "./from-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/to-json.js",
+          "kind": "import-statement",
+          "original": "./to-json.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/from-json.js",
+          "kind": "import-statement",
+          "original": "./from-json.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/merge.js",
+          "kind": "import-statement",
+          "original": "./merge.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/extensions.js",
+          "kind": "import-statement",
+          "original": "./extensions.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js",
+          "kind": "import-statement",
+          "original": "./proto-int64.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/unknown-enum.js",
+          "kind": "import-statement",
+          "original": "./unknown-enum.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/embed.js": {
+      "bytes": 8764,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js",
+          "kind": "import-statement",
+          "original": "../reflect/names.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/fields.js",
+          "kind": "import-statement",
+          "original": "../fields.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wire/base64-encoding.js",
+          "kind": "import-statement",
+          "original": "../wire/base64-encoding.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js",
+          "kind": "import-statement",
+          "original": "../to-binary.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/clone.js",
+          "kind": "import-statement",
+          "original": "../clone.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js",
+          "kind": "import-statement",
+          "original": "../wkt/google/protobuf/descriptor_pb.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/service.js": {
+      "bytes": 808,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/symbols.js": {
+      "bytes": 5749,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/scalar.js": {
+      "bytes": 2105,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js",
+          "kind": "import-statement",
+          "original": "../descriptors.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/types.js": {
+      "bytes": 616,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js": {
+      "bytes": 944,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/boot.js",
+          "kind": "import-statement",
+          "original": "./boot.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/embed.js",
+          "kind": "import-statement",
+          "original": "./embed.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js",
+          "kind": "import-statement",
+          "original": "./enum.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/extension.js",
+          "kind": "import-statement",
+          "original": "./extension.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js",
+          "kind": "import-statement",
+          "original": "./file.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js",
+          "kind": "import-statement",
+          "original": "./message.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/service.js",
+          "kind": "import-statement",
+          "original": "./service.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/symbols.js",
+          "kind": "import-statement",
+          "original": "./symbols.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/scalar.js",
+          "kind": "import-statement",
+          "original": "./scalar.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/types.js",
+          "kind": "import-statement",
+          "original": "./types.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/registry.js",
+          "kind": "import-statement",
+          "original": "../registry.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "constants_pb.js": {
+      "bytes": 854,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        }
+      ],
+      "format": "esm"
+    },
+    "network_constants_pb.js": {
+      "bytes": 3419,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        }
+      ],
+      "format": "esm"
+    },
+    "network_scan_pb.js": {
+      "bytes": 6618,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        },
+        {
+          "path": "constants_pb.js",
+          "kind": "import-statement",
+          "original": "./constants_pb"
+        },
+        {
+          "path": "network_constants_pb.js",
+          "kind": "import-statement",
+          "original": "./network_constants_pb"
+        }
+      ],
+      "format": "esm"
+    },
+    "wifi_config_pb.js": {
+      "bytes": 2082,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        }
+      ],
+      "format": "esm"
+    },
+    "network_config_pb.js": {
+      "bytes": 6227,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        },
+        {
+          "path": "constants_pb.js",
+          "kind": "import-statement",
+          "original": "./constants_pb"
+        },
+        {
+          "path": "network_constants_pb.js",
+          "kind": "import-statement",
+          "original": "./network_constants_pb"
+        }
+      ],
+      "format": "esm"
+    },
+    "sec1_pb.js": {
+      "bytes": 2319,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        },
+        {
+          "path": "constants_pb.js",
+          "kind": "import-statement",
+          "original": "./constants_pb"
+        }
+      ],
+      "format": "esm"
+    },
+    "sec0_pb.js": {
+      "bytes": 1567,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        },
+        {
+          "path": "constants_pb.js",
+          "kind": "import-statement",
+          "original": "./constants_pb"
+        }
+      ],
+      "format": "esm"
+    },
+    "sec2_pb.js": {
+      "bytes": 2419,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        },
+        {
+          "path": "constants_pb.js",
+          "kind": "import-statement",
+          "original": "./constants_pb"
+        }
+      ],
+      "format": "esm"
+    },
+    "session_pb.js": {
+      "bytes": 1340,
+      "imports": [
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf/codegenv2"
+        },
+        {
+          "path": "sec0_pb.js",
+          "kind": "import-statement",
+          "original": "./sec0_pb"
+        },
+        {
+          "path": "sec1_pb.js",
+          "kind": "import-statement",
+          "original": "./sec1_pb"
+        },
+        {
+          "path": "sec2_pb.js",
+          "kind": "import-statement",
+          "original": "./sec2_pb"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/ciphers/utils.js": {
+      "bytes": 39731,
+      "imports": [],
+      "format": "esm"
+    },
+    "node_modules/@noble/ciphers/_polyval.js": {
+      "bytes": 25166,
+      "imports": [
+        {
+          "path": "node_modules/@noble/ciphers/utils.js",
+          "kind": "import-statement",
+          "original": "./utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "node_modules/@noble/ciphers/aes.js": {
+      "bytes": 119493,
+      "imports": [
+        {
+          "path": "node_modules/@noble/ciphers/_polyval.js",
+          "kind": "import-statement",
+          "original": "./_polyval.js"
+        },
+        {
+          "path": "node_modules/@noble/ciphers/utils.js",
+          "kind": "import-statement",
+          "original": "./utils.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "entry.js": {
+      "bytes": 22022,
+      "imports": [
+        {
+          "path": "node_modules/@noble/curves/ed25519.js",
+          "kind": "import-statement",
+          "original": "@noble/curves/ed25519.js"
+        },
+        {
+          "path": "node_modules/@bufbuild/protobuf/dist/esm/index.js",
+          "kind": "import-statement",
+          "original": "@bufbuild/protobuf"
+        },
+        {
+          "path": "network_scan_pb.js",
+          "kind": "import-statement",
+          "original": "./network_scan_pb"
+        },
+        {
+          "path": "wifi_config_pb.js",
+          "kind": "import-statement",
+          "original": "./wifi_config_pb"
+        },
+        {
+          "path": "network_config_pb.js",
+          "kind": "import-statement",
+          "original": "./network_config_pb"
+        },
+        {
+          "path": "network_constants_pb.js",
+          "kind": "import-statement",
+          "original": "./network_constants_pb"
+        },
+        {
+          "path": "sec1_pb.js",
+          "kind": "import-statement",
+          "original": "./sec1_pb"
+        },
+        {
+          "path": "session_pb.js",
+          "kind": "import-statement",
+          "original": "./session_pb"
+        },
+        {
+          "path": "node_modules/@noble/ciphers/aes.js",
+          "kind": "import-statement",
+          "original": "@noble/ciphers/aes.js"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "../../web/provision.js": {
+      "imports": [],
+      "exports": [],
+      "entryPoint": "entry.js",
+      "inputs": {
+        "node_modules/@noble/hashes/utils.js": {
+          "bytesInOutput": 1923
+        },
+        "node_modules/@noble/curves/utils.js": {
+          "bytesInOutput": 2819
+        },
+        "node_modules/@noble/curves/abstract/modular.js": {
+          "bytesInOutput": 6565
+        },
+        "node_modules/@noble/curves/abstract/curve.js": {
+          "bytesInOutput": 5820
+        },
+        "node_modules/@noble/curves/abstract/edwards.js": {
+          "bytesInOutput": 4954
+        },
+        "node_modules/@noble/curves/abstract/montgomery.js": {
+          "bytesInOutput": 2444
+        },
+        "node_modules/@noble/curves/ed25519.js": {
+          "bytesInOutput": 1529
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/index.js": {
+          "bytesInOutput": 0
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/is-message.js": {
+          "bytesInOutput": 142
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/descriptors.js": {
+          "bytesInOutput": 383
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wire/varint.js": {
+          "bytesInOutput": 1957
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/proto-int64.js": {
+          "bytesInOutput": 1558
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/scalar.js": {
+          "bytesInOutput": 256
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/unsafe.js": {
+          "bytesInOutput": 254
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/guard.js": {
+          "bytesInOutput": 70
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wkt/wrappers.js": {
+          "bytesInOutput": 434
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/create.js": {
+          "bytesInOutput": 2518
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/error.js": {
+          "bytesInOutput": 111
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wire/text-encoding.js": {
+          "bytesInOutput": 814
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wire/binary-encoding.js": {
+          "bytesInOutput": 6680
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/message.js": {
+          "bytesInOutput": 1406
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wire/base64-encoding.js": {
+          "bytesInOutput": 1050
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/names.js": {
+          "bytesInOutput": 378
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/restore-json-names.js": {
+          "bytesInOutput": 103
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wire/text-format.js": {
+          "bytesInOutput": 1967
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/reflect/nested-types.js": {
+          "bytesInOutput": 257
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/registry.js": {
+          "bytesInOutput": 11279
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/boot.js": {
+          "bytesInOutput": 2063
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/message.js": {
+          "bytesInOutput": 80
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/enum.js": {
+          "bytesInOutput": 245
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/wkt/google/protobuf/descriptor_pb.js": {
+          "bytesInOutput": 24723
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/from-binary.js": {
+          "bytesInOutput": 4405
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/codegenv2/file.js": {
+          "bytesInOutput": 194
+        },
+        "node_modules/@bufbuild/protobuf/dist/esm/to-binary.js": {
+          "bytesInOutput": 4647
+        },
+        "constants_pb.js": {
+          "bytesInOutput": 264
+        },
+        "network_constants_pb.js": {
+          "bytesInOutput": 1034
+        },
+        "network_scan_pb.js": {
+          "bytesInOutput": 2725
+        },
+        "wifi_config_pb.js": {
+          "bytesInOutput": 630
+        },
+        "network_config_pb.js": {
+          "bytesInOutput": 2692
+        },
+        "sec1_pb.js": {
+          "bytesInOutput": 757
+        },
+        "sec0_pb.js": {
+          "bytesInOutput": 358
+        },
+        "sec2_pb.js": {
+          "bytesInOutput": 807
+        },
+        "session_pb.js": {
+          "bytesInOutput": 382
+        },
+        "node_modules/@noble/ciphers/utils.js": {
+          "bytesInOutput": 2554
+        },
+        "node_modules/@noble/ciphers/aes.js": {
+          "bytesInOutput": 8218
+        },
+        "entry.js": {
+          "bytesInOutput": 11563
+        }
+      },
+      "bytes": 126795
+    }
+  }
+}

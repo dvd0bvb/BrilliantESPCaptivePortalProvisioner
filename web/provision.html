@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Device Wi-Fi Provisioning</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app">
+    <h2>Wi-Fi Provisioning</h2>
+    <div id="global-error" class="error-message hidden"></div>
+
+    <div class="form-group">
+      <div class="scan-header">
+        <label class="section-label">Available Networks</label>
+        <button type="button" id="rescan-btn" class="close-button secondary">Rescan</button>
+      </div>
+      <div id="scan-status" class="status-line hidden">
+        <div class="loading-dots"><span>.</span><span>.</span><span>.</span></div>
+        <span class="status-label">Scanning for networks...</span>
+      </div>
+      <ul id="scan-list" class="scan-list"></ul>
+      <label class="choice-label">
+        <input type="checkbox" id="hidden-ssid-toggle" />
+        <span>Hidden network / enter SSID manually</span>
+      </label>
+    </div>
+
+    <form id="prov-form" novalidate>
+      <div id="manual-ssid-group" class="form-group hidden">
+        <label for="ssid-input">Network Name (SSID)</label>
+        <input type="text" id="ssid-input" placeholder="Enter hidden network SSID" autocomplete="off" />
+      </div>
+
+      <div id="password-group" class="form-group hidden">
+        <label for="password-input">Wi-Fi Password</label>
+        <input type="password" id="password-input" placeholder="Enter password" autocomplete="current-password" />
+      </div>
+
+      <div class="form-group">
+        <label class="section-label">IP Configuration</label>
+        <div class="radio-row">
+          <label class="choice-label">
+            <input type="radio" name="ip-mode" value="dhcp" checked />
+            <span>DHCP (Automatic)</span>
+          </label>
+          <label class="choice-label">
+            <input type="radio" name="ip-mode" value="static" />
+            <span>Static IP</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="static-ip-fields" class="hidden">
+        <div class="form-group-columns">
+          <div class="form-group form-group-ip">
+            <label for="ip-input">IPv4 Address</label>
+            <input type="text" id="ip-input" placeholder="192.168.1.50" />
+          </div>
+          <div class="form-group form-group-ip">
+            <label for="netmask-input">Netmask</label>
+            <input type="text" id="netmask-input" placeholder="255.255.255.0" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="gateway-input">Gateway</label>
+          <input type="text" id="gateway-input" placeholder="192.168.1.1" />
+        </div>
+        <div class="form-group-columns">
+          <div class="form-group form-group-ip">
+            <label for="dns1-input">Primary DNS</label>
+            <input type="text" id="dns1-input" placeholder="1.1.1.1" />
+          </div>
+          <div class="form-group form-group-ip">
+            <label for="dns2-input">Secondary DNS (optional)</label>
+            <input type="text" id="dns2-input" placeholder="8.8.8.8" />
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" id="submit-btn" disabled>Connect</button>
+    </form>
+  </div>
+
+  <div id="status-modal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <h3 id="modal-title">Connecting...</h3>
+      <div class="status-line">
+        <div id="modal-icon" class="svg-wrapper"></div>
+        <span id="modal-status-text" class="status-label">Applying network settings...</span>
+      </div>
+      <div id="modal-error" class="error-message hidden"></div>
+      <div class="button-footer">
+        <button type="button" id="modal-close-btn" class="close-button secondary hidden">Close &amp; Edit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/provision.js"></script>
+</body>
+</html>
